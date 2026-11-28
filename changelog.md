@@ -1,5 +1,6 @@
-# Unreleased
+# 0.1.2.2 (2026-11-28)
 
+* Add separate benchmark for `alter` vs `alterM` vs `delete` (see [#45](https://github.com/klapaucius/vector-hashtables/pull/45)).
 * Fix `alter` and `alterM` losing other keys of the same bucket when deleting (see [#43](https://github.com/klapaucius/vector-hashtables/issues/43)).
 
 # 0.1.2.1 (2025-06-17)
